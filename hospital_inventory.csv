@@ -1,0 +1,31 @@
+item,current_stock,price,historical_usage,critical_level,demand_score,future_usage
+Paracetamol Tablets,295,66.36,188,24,0.36,210
+Ibuprofen Tablets,56,264.05,22,19,0.39,18
+Amoxicillin Capsules,386,305.77,257,8,0.86,251
+Insulin Vials,154,253.61,178,25,0.51,225
+Disposable Syringes (5ml),261,362.24,180,33,0.55,211
+Disposable Syringes (10ml),100,185.63,206,15,0.82,190
+IV Drip Set,62,138.01,277,29,0.53,306
+Oxygen Cylinder,470,6.29,141,28,0.93,146
+Surgical Gloves (Box),360,250.24,58,33,0.87,60
+Face Masks (Box),365,352.76,119,9,0.23,114
+Hand Sanitizer (500ml),362,289.76,279,33,0.32,276
+Saline Solution (1L),93,190.77,288,33,0.73,332
+Antiseptic Solution,87,162.57,83,11,0.89,124
+Blood Pressure Monitor,178,49.14,55,32,0.32,64
+Thermometer (Digital),359,326.77,205,18,0.47,249
+Stethoscope,34,31.94,55,9,0.85,92
+Bandages (Roll),210,49.36,96,10,0.63,110
+Cotton Wool (500g),406,206.03,120,17,0.25,164
+Surgical Blades,320,343.39,278,40,0.31,325
+Vaccines (Polio),130,454.24,58,23,0.74,42
+Vaccines (COVID-19),459,121.02,35,5,0.4,55
+Antihistamine Tablets,282,195.13,81,36,0.43,130
+Cough Syrup,236,270.72,26,49,0.79,37
+Diabetes Test Strips,168,266.09,58,9,0.72,99
+HIV Test Kits,89,193.59,288,14,0.62,322
+Pregnancy Test Kits,417,432.71,197,33,0.29,190
+X-Ray Film,371,159.78,204,40,0.85,250
+Surgical Sutures,489,227.36,212,45,0.56,229
+Wheelchairs,436,184.41,38,44,0.52,78
+Crutches,341,18.74,186,16,0.96,188

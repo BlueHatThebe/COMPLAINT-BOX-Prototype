@@ -1,0 +1,3631 @@
+[
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "loss of taste",
+            "chest pain",
+            "dry cough",
+            "fever",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "headache",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "sore throat",
+            "fatigue",
+            "sneezing",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "chest pain",
+            "loss of taste"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "dry cough",
+            "loss of taste"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "wheezing",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "palpitations",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "chills",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "chest pain",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "loss of taste",
+            "dry cough",
+            "chest pain"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "headache",
+            "chills",
+            "high fever",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "fatigue",
+            "sneezing",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "dry cough",
+            "chest pain",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "chest pain",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "headache",
+            "chills",
+            "fatigue",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "dry cough",
+            "shortness of breath",
+            "chest pain",
+            "fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "chest pain",
+            "fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "palpitations",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "dry cough",
+            "chest pain"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "headache",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sore throat",
+            "mild fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "wheezing",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "shortness of breath",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "body ache",
+            "chills",
+            "high fever",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "fatigue",
+            "sore throat",
+            "runny nose",
+            "sneezing",
+            "mild fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "palpitations",
+            "headache",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "chest pain",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "chest pain",
+            "fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "headache",
+            "body ache",
+            "fatigue",
+            "high fever"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "high fever"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "chest pain",
+            "palpitations",
+            "dizziness"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "high fever",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "sneezing"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "fatigue",
+            "sneezing",
+            "sore throat"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "chest pain",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "headache",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "runny nose",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "loss of taste",
+            "fever",
+            "chest pain",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "headache",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "headache",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "body ache",
+            "headache",
+            "high fever",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sore throat",
+            "sneezing",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "loss of taste",
+            "fever",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "fatigue"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "dizziness",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sneezing",
+            "mild fever",
+            "sore throat",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sneezing",
+            "mild fever",
+            "sore throat",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "dizziness",
+            "headache",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "mild fever",
+            "sore throat",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "chest pain",
+            "dry cough",
+            "loss of taste",
+            "shortness of breath",
+            "fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sneezing",
+            "sore throat",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "body ache",
+            "high fever",
+            "chills",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "chest pain",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "dizziness",
+            "chest pain",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "headache",
+            "chills",
+            "body ache",
+            "fatigue",
+            "high fever"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "fatigue",
+            "sneezing",
+            "sore throat"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "loss of taste",
+            "chest pain"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "fatigue",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "palpitations",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "chest pain",
+            "shortness of breath",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "loss of taste",
+            "dry cough",
+            "chest pain"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sore throat",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "mild fever",
+            "sneezing",
+            "sore throat"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "chest pain",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "dry cough",
+            "fever",
+            "loss of taste"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "wheezing",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "sneezing",
+            "mild fever",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "headache",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "chest pain",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "dry cough",
+            "shortness of breath",
+            "loss of taste"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "chest pain"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "chest pain",
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "body ache",
+            "high fever"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "dry cough",
+            "shortness of breath",
+            "fever",
+            "loss of taste"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "dry cough",
+            "chest pain",
+            "loss of taste",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "fatigue",
+            "mild fever",
+            "sneezing",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "dizziness",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "fatigue",
+            "mild fever",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "headache",
+            "palpitations",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "body ache",
+            "high fever",
+            "fatigue",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sore throat",
+            "fatigue",
+            "runny nose",
+            "sneezing",
+            "mild fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "sneezing"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "chest pain",
+            "shortness of breath",
+            "fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sneezing",
+            "runny nose",
+            "mild fever",
+            "sore throat"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "sore throat",
+            "mild fever",
+            "sneezing",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "headache",
+            "palpitations",
+            "dizziness"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sore throat",
+            "runny nose",
+            "mild fever",
+            "fatigue",
+            "sneezing"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "chest pain",
+            "shortness of breath",
+            "dry cough",
+            "fever",
+            "loss of taste"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "sneezing",
+            "fatigue",
+            "runny nose",
+            "sore throat"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "mild fever",
+            "sore throat",
+            "sneezing",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "dizziness",
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "chest pain",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "chest pain",
+            "dry cough",
+            "fever",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sore throat",
+            "fatigue",
+            "sneezing",
+            "runny nose",
+            "mild fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "palpitations",
+            "dizziness",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "runny nose",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "headache",
+            "high fever"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "loss of taste",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "fatigue",
+            "body ache",
+            "headache",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "chest pain",
+            "dizziness",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "chills",
+            "fatigue"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "fever",
+            "loss of taste",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "loss of taste",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "dry cough",
+            "loss of taste",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "headache",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "fatigue"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "dizziness",
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "dizziness",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "body ache",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "headache",
+            "high fever",
+            "fatigue",
+            "body ache",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "headache",
+            "fatigue",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "runny nose"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "headache",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "chills",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "fatigue",
+            "sore throat"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "high fever",
+            "chills",
+            "fatigue",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "body ache",
+            "high fever",
+            "chills",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "wheezing",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "high fever",
+            "body ache",
+            "fatigue"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "chest pain",
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "headache",
+            "high fever",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "dizziness",
+            "chest pain",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sneezing",
+            "runny nose",
+            "fatigue",
+            "mild fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "wheezing",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "sneezing",
+            "mild fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "body ache",
+            "fatigue",
+            "chills",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "loss of taste",
+            "chest pain",
+            "fever"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "chest pain",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "chest pain"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "mild fever",
+            "sneezing",
+            "runny nose",
+            "fatigue"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "loss of taste",
+            "chest pain",
+            "dry cough",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "chest pain",
+            "dry cough",
+            "loss of taste"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "loss of taste",
+            "chest pain",
+            "fever",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "headache",
+            "dizziness",
+            "palpitations"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Common Cold",
+        "symptoms": [
+            "runny nose",
+            "fatigue",
+            "mild fever",
+            "sore throat"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup",
+            "Vitamin C"
+        ],
+        "precautions": [
+            "Rest well",
+            "Drink warm fluids",
+            "Avoid cold weather"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "dizziness",
+            "palpitations",
+            "chest pain"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "shortness of breath",
+            "fever",
+            "loss of taste",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "dizziness"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "body ache",
+            "chills",
+            "fatigue",
+            "high fever"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "chest pain",
+            "headache",
+            "dizziness"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "chest tightness",
+            "wheezing"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "loss of taste",
+            "chest pain",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "loss of taste",
+            "dry cough",
+            "shortness of breath"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "COVID-19",
+        "symptoms": [
+            "fever",
+            "dry cough"
+        ],
+        "medicines": [
+            "Paracetamol",
+            "Cough Syrup"
+        ],
+        "precautions": [
+            "Wear a mask",
+            "Isolate",
+            "Monitor oxygen level"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "fatigue",
+            "body ache",
+            "high fever",
+            "chills"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Hypertension",
+        "symptoms": [
+            "palpitations",
+            "chest pain",
+            "headache"
+        ],
+        "medicines": [
+            "Amlodipine",
+            "Lisinopril"
+        ],
+        "precautions": [
+            "Reduce salt intake",
+            "Exercise regularly",
+            "Manage stress"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Asthma",
+        "symptoms": [
+            "shortness of breath",
+            "wheezing",
+            "chest tightness"
+        ],
+        "medicines": [
+            "Inhaler",
+            "Steroids (doctor prescribed)"
+        ],
+        "precautions": [
+            "Avoid smoke/pollution",
+            "Use inhaler regularly"
+        ],
+        "serious": true
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "body ache",
+            "high fever"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "headache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    },
+    {
+        "disease": "Flu",
+        "symptoms": [
+            "chills",
+            "headache",
+            "high fever",
+            "fatigue",
+            "body ache"
+        ],
+        "medicines": [
+            "Oseltamivir",
+            "Ibuprofen"
+        ],
+        "precautions": [
+            "Stay hydrated",
+            "Isolate if fever is high",
+            "Rest"
+        ],
+        "serious": false
+    }
+]
